@@ -1,0 +1,5 @@
+{
+  "name": "Discord Server Dashboard",
+  "description": "A dashboard to manage a simulated Discord server, featuring category and channel creation, member management, and an AI-powered bot named Dia powered by the Gemini API.",
+  "requestFramePermissions": []
+}
